@@ -126,7 +126,12 @@ DOMAIN-SUFFIX,buf.build
 DOMAIN-SUFFIX,bufferbloat.net
 DOMAIN-SUFFIX,builds.parsec.app
 DOMAIN-SUFFIX,buymeacoffee.com
+DOMAIN-SUFFIX,byteeffecttos-g.com
+DOMAIN-SUFFIX,byteeffecttos.com
+DOMAIN-SUFFIX,bytegecko-i18n.com
+DOMAIN-SUFFIX,bytegecko.com
 DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,byteoversea.net
 DOMAIN-SUFFIX,canva.com
 DOMAIN-SUFFIX,canva.dev
 DOMAIN-SUFFIX,capacitorjs.com
@@ -162,6 +167,7 @@ DOMAIN-SUFFIX,clashofclans.com
 DOMAIN-SUFFIX,clashroyaleapp.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clevelandclinic.org
 DOMAIN-SUFFIX,clickup.com
 DOMAIN-SUFFIX,clip.opus.pro
@@ -395,6 +401,8 @@ DOMAIN-SUFFIX,graylog.org
 DOMAIN-SUFFIX,grizzlysms.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,groupon.com
 DOMAIN-SUFFIX,guilded.gg
@@ -441,6 +449,7 @@ DOMAIN-SUFFIX,hybrid-analysis.com
 DOMAIN-SUFFIX,i.sakh.com
 DOMAIN-SUFFIX,ibm.com
 DOMAIN-SUFFIX,ibytedtos.com
+DOMAIN-SUFFIX,ibyteimg.com
 DOMAIN-SUFFIX,idelreal.org
 DOMAIN-SUFFIX,iditelesombase.org
 DOMAIN-SUFFIX,idolcomplex.com
@@ -472,8 +481,10 @@ DOMAIN-SUFFIX,internalfb.com
 DOMAIN-SUFFIX,intuit.com
 DOMAIN-SUFFIX,intuitibits.com
 DOMAIN-SUFFIX,ionos.com
+DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,iptv.online
 DOMAIN-SUFFIX,is.fi
+DOMAIN-SUFFIX,isnssdk.com
 DOMAIN-SUFFIX,istories.media
 DOMAIN-SUFFIX,itch.io
 DOMAIN-SUFFIX,itninja.com
@@ -666,6 +677,7 @@ DOMAIN-SUFFIX,notion.com
 DOMAIN-SUFFIX,notion.new
 DOMAIN-SUFFIX,notion.site
 DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notionusercontent.com
 DOMAIN-SUFFIX,novaline.fm
 DOMAIN-SUFFIX,novaya.no
 DOMAIN-SUFFIX,novayagazeta.eu
@@ -889,6 +901,7 @@ DOMAIN-SUFFIX,sephora.com
 DOMAIN-SUFFIX,servarr.com
 DOMAIN-SUFFIX,severreal.org
 DOMAIN-SUFFIX,sfdcopens.com
+DOMAIN-SUFFIX,sgpstatp.com
 DOMAIN-SUFFIX,sharefile.com
 DOMAIN-SUFFIX,sharefile.io
 DOMAIN-SUFFIX,shikimori.me
